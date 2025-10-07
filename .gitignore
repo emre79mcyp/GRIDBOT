@@ -1,0 +1,176 @@
+# ============================================================================
+# TRADING BOT - GIT IGNORE FILE
+# Prevents sensitive data and generated files from being committed
+# ============================================================================
+
+# ============================================================================
+# CRITICAL: API Keys & Secrets (NEVER COMMIT!)
+# ============================================================================
+*api_key*
+*secret*
+*API_KEY*
+*SECRET_KEY*
+.env
+.env.*
+config.json
+secrets.json
+credentials.json
+keys.txt
+
+# ============================================================================
+# Bot State Files (Trading positions and history)
+# ============================================================================
+# All JSON files except requirements/config templates
+*.json
+!requirements.json
+!package.json
+
+# State files
+*.pkl
+*.pickle
+bot_state*
+grid_bot_*.json
+trades.json
+state_*.json
+
+# ============================================================================
+# Log Files
+# ============================================================================
+*.log
+*.log.*
+logs/
+gridbot_*.log
+
+# ============================================================================
+# Generated Reports
+# ============================================================================
+reports/
+report_*.txt
+report_*.json
+report_*.csv
+performance_*.json
+daily_*.json
+weekly_*.json
+monthly_*.json
+all_time_*.json
+
+# ============================================================================
+# Python Cache & Environment
+# ============================================================================
+# Byte-compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ============================================================================
+# IDE & Editor Files
+# ============================================================================
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+
+# Jupyter
+.ipynb_checkpoints
+*.ipynb
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# ============================================================================
+# Operating System Files
+# ============================================================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+.directory
+
+# ============================================================================
+# Backup & Temporary Files
+# ============================================================================
+*.bak
+*.backup
+*.old
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# ============================================================================
+# Test & Development Data
+# ============================================================================
+test_data/
+backtest_results/
+paper_trading_data/
+test_reports/
+sandbox/
+
+# ============================================================================
+# Personal Notes & Documentation Drafts
+# ============================================================================
+TODO.md
+NOTES.md
+NOTES.txt
+my_notes.*
+strategy_ideas.*
+private_notes.*
+
+# ============================================================================
+# Database Files (if you add database later)
+# ============================================================================
+*.db
+*.sqlite
+*.sqlite3
+
+# ============================================================================
+# Compressed Archives
+# ============================================================================
+*.zip
+*.tar.gz
+*.rar
+*.7z
